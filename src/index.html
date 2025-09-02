@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Demo</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="bg-gray-100 min-h-screen">
+    <!-- Header -->
+    <header class="hero-section">
+        <div class="container mx-auto px-4 py-6">
+            <h1 class="text-3xl font-bold">Tailwind CSS Demo</h1>
+            <p class="text-brand-100 mt-2">A simple project showcasing custom colors and @apply directives</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Hero Section -->
+        <section class="bg-white rounded-lg shadow-md p-8 mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Welcome to Our Demo</h2>
+            <p class="text-gray-600 mb-6">This is a simple demonstration of Tailwind CSS utilities in action.</p>
+            <button id="demo-btn" class="btn-primary pulse-electric">
+                Click Me!
+            </button>
+        </section>
+
+        <!-- Cards Section -->
+        <section class="grid md:grid-cols-3 gap-6 mb-8">
+            <div class="card">
+                <div class="feature-icon-brand">
+                    <span>1</span>
+                </div>
+                <h3 class="card-header">Feature One</h3>
+                <p class="card-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            
+            <div class="card">
+                <div class="feature-icon-sunset">
+                    <span>2</span>
+                </div>
+                <h3 class="card-header">Feature Two</h3>
+                <p class="card-content">Sed do eiusmod tempor incididunt ut labore et dolore magna.</p>
+            </div>
+            
+            <div class="card">
+                <div class="feature-icon-electric">
+                    <span>3</span>
+                </div>
+                <h3 class="card-header">Feature Three</h3>
+                <p class="card-content">Ut enim ad minim veniam, quis nostrud exercitation.</p>
+            </div>
+        </section>
+
+        <!-- Interactive Section -->
+        <section class="bg-white rounded-lg shadow-md p-8 mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Interactive Demo</h2>
+            <div id="message" class="hidden bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mb-4">
+                Button clicked! Tailwind classes are working perfectly.
+            </div>
+            <div class="flex flex-wrap gap-4">
+                <button class="btn-secondary">
+                    Sunset Button
+                </button>
+                <button class="btn-accent">
+                    Electric Button
+                </button>
+                <button class="bg-coral hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition duration-300">
+                    Coral Button
+                </button>
+            </div>
+        </section>
+
+        <!-- Form Section -->
+        <section class="bg-white rounded-lg shadow-md p-8 mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-6">Contact Form</h2>
+            <form id="contact-form" class="space-y-4">
+                <div class="grid md:grid-cols-2 gap-4">
+                    <div>
+                        <label for="firstName" class="label">First Name</label>
+                        <input type="text" id="firstName" name="firstName" class="input-field">
+                    </div>
+                    <div>
+                        <label for="lastName" class="label">Last Name</label>
+                        <input type="text" id="lastName" name="lastName" class="input-field">
+                    </div>
+                </div>
+                <div>
+                    <label for="email" class="label">Email</label>
+                    <input type="email" id="email" name="email" class="input-field">
+                </div>
+                <div>
+                    <label for="message" class="label">Message</label>
+                    <textarea id="message" name="message" rows="4" class="input-field resize-none"></textarea>
+                </div>
+                <div class="flex items-center">
+                    <input type="checkbox" id="newsletter" name="newsletter" 
+                           class="h-4 w-4 text-blue-600 focus:ring-blue-500 border-gray-300 rounded">
+                    <label for="newsletter" class="ml-2 block text-sm text-custom-gray-700">
+                        Subscribe to our newsletter
+                    </label>
+                </div>
+                <button type="submit" class="w-full btn-primary">
+                    Send Message
+                </button>
+            </form>
+        </section>
+
+        <!-- Modal Demo Section -->
+        <section class="bg-white rounded-lg shadow-md p-8 mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">Modal Demo</h2>
+            <p class="text-gray-600 mb-4">Click the button below to see a Tailwind-styled modal in action.</p>
+            <button id="modal-trigger" class="bg-deep-purple hover:bg-brand-700 text-white font-bold py-2 px-6 rounded-lg transition duration-300">
+                Open Modal
+            </button>
+        </section>
+
+        <!-- Progress & Stats Section -->
+        <section class="bg-white rounded-lg shadow-md p-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-6">Progress & Statistics</h2>
+            <div class="grid md:grid-cols-3 gap-6 mb-8">
+                <div class="text-center">
+                    <div class="stat-number-brand">1,234</div>
+                    <div class="text-custom-gray-600">Total Users</div>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number-neon">98%</div>
+                    <div class="text-custom-gray-600">Satisfaction Rate</div>
+                </div>
+                <div class="text-center">
+                    <div class="stat-number-coral">24/7</div>
+                    <div class="text-custom-gray-600">Support Available</div>
+                </div>
+            </div>
+            
+            <!-- Progress Bars -->
+            <div class="space-y-4">
+                <div>
+                    <div class="flex justify-between text-sm text-custom-gray-600 mb-1">
+                        <span>HTML/CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill-brand" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between text-sm text-custom-gray-600 mb-1">
+                        <span>JavaScript</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill-sunset" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div>
+                    <div class="flex justify-between text-sm text-custom-gray-600 mb-1">
+                        <span>Tailwind CSS</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill-coral" style="width: 85%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal -->
+    <div id="modal" class="fixed inset-0 bg-gray-600 bg-opacity-50 overflow-y-auto h-full w-full hidden z-50">
+        <div class="relative top-20 mx-auto p-5 border w-96 shadow-lg rounded-md bg-white">
+            <div class="mt-3">
+                <div class="flex items-center justify-between mb-4">
+                    <h3 class="text-lg font-medium text-gray-900">Sample Modal</h3>
+                    <button id="modal-close" class="text-custom-gray-400 hover:text-custom-gray-600">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="mt-2 px-7 py-3">
+                    <p class="text-sm text-gray-500">
+                        This is a beautiful modal created with Tailwind CSS utilities. It demonstrates responsive design, 
+                        backdrop blur, and smooth animations.
+                    </p>
+                </div>
+                <div class="flex items-center px-4 py-3 space-x-2">
+                    <button id="modal-confirm" class="px-4 py-2 btn-primary">
+                        Confirm
+                    </button>
+                    <button id="modal-cancel" 
+                            class="px-4 py-2 bg-custom-gray-300 text-custom-gray-700 text-base font-medium rounded-md shadow-sm hover:bg-custom-gray-400 focus:outline-none focus:ring-2 focus:ring-custom-gray-300">
+                        Cancel
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-custom-gray-800 text-white py-6 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Tailwind Demo. Built with custom colors, @apply directives, and Parcel.</p>
+        </div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>

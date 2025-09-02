@@ -1,0 +1,21 @@
+{
+  "name": "test-tailwind",
+  "version": "1.0.0",
+  "description": "A small project with Parcel and Tailwind CSS",
+  "scripts": {
+    "dev": "parcel src/index.html",
+    "build": "parcel build src/index.html",
+    "start": "npm run dev"
+  },
+  "keywords": ["parcel", "tailwind", "css"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tailwindcss": "^3.3.3"
+  },
+  "devDependencies": {
+    "parcel": "^2.9.3",
+    "postcss": "^8.4.29",
+    "autoprefixer": "^10.4.15"
+  }
+}
